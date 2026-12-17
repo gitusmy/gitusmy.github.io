@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Push-ups Tracker — your phone counts every rep</title>
+<meta name="description" content="Put your phone on the floor and do push-ups. Push-ups Tracker counts every rep out loud, builds a 24-level plan, and keeps your history. Video never leaves your iPhone.">
+<meta name="theme-color" content="#122738">
+<meta property="og:title" content="Push-ups Tracker — your phone counts every rep">
+<meta property="og:description" content="Counting, a 24-level plan, 10 push-up variations and a leaderboard. On-device, never recorded.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kranus.com/workout/">
+<meta property="og:image" content="https://kranus.com/workout/assets/app-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://kranus.com/workout/">
+<link rel="icon" href="assets/app-icon.png">
+<link rel="apple-touch-icon" href="assets/app-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="Push-ups Tracker">
+      <img src="assets/app-icon.png" alt="" width="32" height="32">
+      <span>Push-ups Tracker</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections" data-i18n-attr="aria-label:nav.label">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#plan" data-i18n="nav.plan">Plan</a>
+      <a href="#exercises" data-i18n="nav.exercises">Exercises</a>
+      <a href="#progress" data-i18n="nav.progress">Progress</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="lang"></div>
+    <a class="btn btn--sm" href="#download" data-i18n="nav.download">Download</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 01 HERO -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow"><i class="dot"></i> <span data-i18n="hero.eyebrow">iPhone &amp; Android</span></p>
+      <h1 data-i18n="hero.h1">Push-ups,<br>counted for&nbsp;you.</h1>
+      <p class="lead" data-i18n="hero.lead">Put your phone on the floor and just push. Every rep is counted and spoken out loud, then added to a plan that gets you from 10 to 160.</p>
+      <div class="stores" id="download-hero">
+        <a class="store" data-store="ios" href="#" data-i18n-attr="aria-label:store.ariaIos">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small data-i18n="store.dl">Download on the</small>App Store</span>
+        </a>
+        <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.arms.workout.at.home" data-i18n-attr="aria-label:store.ariaAndroid">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8L13 12 3.6 22.2z"/><path fill="#00E176" d="M3.6 1.8L16.3 8.7 13 12z"/><path fill="#FF3A44" d="M3.6 22.2L16.3 15.3 13 12z"/><path fill="#FFC800" d="M16.3 8.7L20.6 11q.6 1 0 2l-4.3 2.300L13 12z"/></svg>
+          <span><small data-i18n="store.get">Get it on</small>Google Play</span>
+        </a>
+      </div>
+      <ul class="hero__facts">
+        <li><b>24</b> <span data-i18n="hero.f1">levels</span></li>
+        <li><b>10</b> <span data-i18n="hero.f2">variations</span></li>
+        <li><b>0</b> <span data-i18n="hero.f3">video stored</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__stage" aria-hidden="true">
+      <div class="floor"></div>
+      <div class="device device--back" style="--s:.62"><div class="screen" data-screen="plan"></div></div>
+      <div class="device device--front" style="--s:.82"><div class="screen" data-screen="pushups" data-live></div></div>
+      <div class="chip chip--a"><i class="dot dot--red"></i> <span data-i18n="hero.chipA">Rep counted</span></div>
+      <div class="chip chip--b" data-i18n="hero.chipB">On-device only</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 HOW -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+      <h2 data-i18n="how.h2">Phone down.<br>Hands down. Done.</h2>
+    </header>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__n">1</span>
+        <div class="step__art"><svg class="pushfig" viewBox="0 0 59 59" role="img" data-i18n-attr="aria-label:how.figAlt"><g class="fig"><g transform="translate(3.22, 22.85)">
+      <path d="M1.67 15.35C1.9 14.73 2.25 14.42 2.69 13.95C4.13 12.45 5.76 11.06 7.42 9.8C8.59 8.94 9.86 8.06 11.17 7.44C11.44 7.3 11.79 7.24 11.99 7.01C12.46 6.48 12.93 5.94 13.41 5.41C14.7 4 15.96 2.46 17.59 1.43C19.51 0.18 21.74 0.01 23.96 0L24.25 0.03C24.32 0.7 24.31 1.3 24.53 1.95C25.28 4.28 27.74 5.91 29.86 6.88C30.03 6.96 30.19 7.01 30.35 7.12C30.09 7.53 29.46 7.98 29.09 8.31C26.89 10 24.39 11.31 21.91 12.54C20.36 13.28 18.79 13.98 17.21 14.64C14.73 15.67 12.23 16.62 9.69 17.5C9.4 17.59 9.2 17.71 8.97 17.92C8.05 18.77 8.2 19.64 8.42 20.75C8.67 22.05 7.78 21.99 6.8 22C6.48 21.46 6.18 20.59 6.07 19.97C5.9 19.07 6.04 18.17 6.11 17.27C6.12 16.79 6.71 16.39 7.03 16.1C7.51 15.7 8.02 15.49 8.54 15.18C9.38 14.63 10.2 14.08 11.07 13.57C12.1 12.98 13.35 12.4 14.51 12.16C15.49 12 16.33 11.73 17.22 11.31C18.01 10.93 18.86 10.57 19.6 10.12C20.94 9.28 22.19 8.24 23.38 7.21C23.52 7.03 23.95 6.88 23.87 6.62C23.54 6.68 23.29 6.91 22.99 7.05C20.96 8.21 18.87 9.28 16.74 10.26C15.81 10.68 14.84 10.98 13.83 11.14C12.98 11.27 12.17 11.67 11.42 12.07C9.53 13.14 7.84 14.57 6.11 15.87C5.46 16.34 4.65 17 3.89 17.24C3.45 17.34 3.28 17.47 2.98 17.8C2.13 18.77 2.5 19.74 2.65 20.85C2.79 22 1.82 21.98 0.97 21.95C0.79 21.53 0.61 21.13 0.48 20.69C-0.05 19.12 -0.07 17.58 0.08 15.93C0.62 15.75 1.14 15.57 1.67 15.35Z" fill="#FFFFFF"/>
+    </g>
+    <g transform="translate(28.99, 16.69)">
+      <path d="M0.09 6.05C0.98 5.66 1.85 5.4 2.8 5.18C3.82 4.94 4.78 4.72 5.7 4.17C7.84 2.93 9.54 1.01 11.98 0.32C12.88 0.05 13.85 -0.07 14.78 0.04C15.8 0.16 16.54 0.48 17.36 1.07C17.33 2.06 17.44 2.86 17.84 3.77C18.33 4.87 19.18 5.82 20.24 6.39L20.23 6.56C19.66 6.94 19.1 7.31 18.49 7.63C17.26 8.29 15.97 8.83 14.66 9.32C14.56 9.36 14.46 9.4 14.36 9.45C13.8 11.13 12.11 12.94 11.26 14.48C10.94 15.07 10.6 15.64 10.23 16.2C10.3 17.26 10.11 18.2 9.76 19.19C9.67 19.42 9.58 19.65 9.52 19.89C9.06 21.69 8.35 24.1 8.11 25.95C9.27 26.75 10.73 26.76 10.89 27.87C10.67 27.9 10.44 27.9 10.22 27.9C8.53 27.94 6.85 28.01 5.17 27.71C5.21 26.47 5.13 25.25 5.4 24.04C5.91 21.72 6.43 19.4 6.94 17.09C7.13 16.38 7.12 15.65 7.23 14.93C7.53 12.49 8.86 9.86 9.61 7.51C10.04 6.24 10.79 4.25 12.09 3.65C12.19 3.58 12.31 3.6 12.4 3.5L12.42 3.37C11.08 2.92 10.29 3.69 9.6 4.74C8.79 6.06 8.31 7.69 7.94 9.19C7.75 9.95 7.39 10.61 7.23 11.37C6.8 11.52 6.53 11.7 6.08 11.83C5.74 11.9 5.52 11.97 5.17 11.86C4.47 11.68 3.81 11.42 3.17 11.07C2.24 10.56 1.52 9.96 0.86 9.12C0.19 8.12 -0.18 7.28 0.09 6.05Z" fill="#FFFFFF"/>
+    </g>
+    <g class="arm"><g transform="translate(47.47, 24.16) rotate(-5.44, 3.7, 9.81)">
+      <path d="M0.02 1.87C1.21 1.37 2.41 0.79 3.5 0.11C3.63 0.02 3.64 0.01 3.8 0C3.84 0.19 3.83 0.38 3.84 0.57L4.13 11.27C4.18 13.01 4.22 14.76 4.27 16.5C4.35 16.9 4.38 17.18 4.76 17.46C5.42 18.01 6.94 18.94 7.22 19.09C7.37 19.21 7.43 19.22 7.38 19.43C7.28 19.55 7.01 19.62 6.81 19.62C6 19.62 5.22 19.43 4.41 19.42C3.31 19.39 2.24 19.31 1.15 19.18C1.13 18.36 1.05 17.52 1.01 16.7C0.7 11.9 0.36 7.1 0.02 2.29C0.02 2.14 -0.03 2.02 0.02 1.87Z" fill="#FFFFFF"/>
+    </g>
+    </g><g transform="translate(47.69, 14.15)">
+      <path d="M0.59 6.14C-0.83 3.79 0.44 0.76 3.09 0.11C6.32 -0.64 9.03 2.52 7.78 5.6C6.49 8.64 2.32 8.96 0.59 6.14Z" fill="#FFFFFF"/>
+    </g>
+    </g><g class="phone"><g transform="translate(40.67, 38.03)">
+      <g transform="translate(2.66, 0)">
+        <path d="M1.59 0C2.33 -0.03 2.97 0.21 3.5 0.71C3.53 0.76 3.53 0.81 3.5 0.85C3.39 0.99 3.26 1.1 3.11 1.19C2.48 0.63 1.76 0.51 0.96 0.8C0.79 0.91 0.63 1.03 0.48 1.17C0.43 1.19 0.38 1.19 0.33 1.17C0.23 1.06 0.12 0.96 0.02 0.85C-0.01 0.8 0 0.74 0.03 0.69C0.48 0.29 1 0.06 1.59 0Z" fill-rule="evenodd" fill="#FE4542" fill-opacity="0.96"/>
+      </g>
+      <g transform="translate(3.25, 0.81)">
+        <path d="M0.96 0C1.43 -0.02 1.85 0.1 2.22 0.37C2.31 0.44 2.34 0.53 2.32 0.63C2.22 0.75 2.11 0.85 1.98 0.93C1.74 0.75 1.47 0.64 1.17 0.6C0.9 0.63 0.67 0.73 0.46 0.89C0.41 0.92 0.35 0.93 0.3 0.91C0.2 0.82 0.11 0.73 0.02 0.63C-0.01 0.57 -0.01 0.51 0.02 0.45C0.29 0.2 0.61 0.05 0.96 0Z" fill-rule="evenodd" fill="#FE4542" fill-opacity="0.96"/>
+      </g>
+      <g transform="translate(3.91, 1.65)">
+        <path d="M0.26 0.02C0.53 -0.03 0.77 0.03 0.98 0.2C1.01 0.24 1.01 0.27 0.98 0.31C0.84 0.45 0.7 0.6 0.56 0.74C0.52 0.76 0.48 0.76 0.44 0.74C0.28 0.59 0.13 0.43 0 0.26C0.01 0.22 0.02 0.19 0.04 0.16C0.12 0.13 0.2 0.08 0.26 0.02Z" fill-rule="evenodd" fill="#FE4442" fill-opacity="0.94"/>
+      </g>
+      <g transform="translate(0, 2.63)">
+        <path d="M0.57 0C2.5 0 4.42 0 6.35 0.02C6.78 0.2 6.96 0.52 6.91 0.98C6.94 1.32 6.84 1.6 6.61 1.84C6.51 1.92 6.4 1.97 6.28 1.99C4.4 2.01 2.52 2.01 0.64 1.99C0.15 1.84 -0.06 1.5 0.01 0.98C-0.03 0.52 0.15 0.19 0.57 0Z" fill-rule="evenodd" fill="#C3C3C3" fill-opacity="0.98"/>
+      </g>
+    </g>
+  </g></svg></div>
+        <h3 data-i18n="how.s1t">Lay it under your face</h3>
+        <p data-i18n="how.s1p">Face up on the floor. Tap <b>Start workouts</b> and get into position.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">2</span>
+        <div class="step__art step__art--count">
+          <div class="beeps"><i></i><i></i><i></i><i></i><i class="long"></i></div>
+          <div class="bigcount" data-count>0</div>
+        </div>
+        <h3 data-i18n="how.s2t">Wait for the beeps</h3>
+        <p data-i18n="how.s2p">Four short, one long. Then push. Every rep is counted and said out loud.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n">3</span>
+        <div class="step__art step__art--report">
+          <div class="mini"><span data-i18n="how.cal">Calories</span><b>21</b></div>
+          <div class="mini"><span data-i18n="how.speed">Speed</span><b>0.5<small data-i18n="unit.speed"> p.u./s</small></b></div>
+          <div class="mini"><span data-i18n="how.time">Time</span><b>01:16</b></div>
+        </div>
+        <h3 data-i18n="how.s3t">Get your report</h3>
+        <p data-i18n="how.s3p">Calories, speed and duration, saved to history and your rating.</p>
+      </li>
+    </ol>
+    <p class="note reveal" data-i18n="how.note">iPhone counts with the front camera. Android counts with the phone’s sensor. No camera permission? iPhone falls back to the motion sensor in your pocket.</p>
+  </div>
+</section>
+
+<!-- 03 PLAN -->
+<section class="sec sec--alt" id="plan">
+  <div class="wrap plan">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-i18n="plan.eyebrow">Workout plan</p>
+      <h2 data-i18n="plan.h2">A plan for<br>every single&nbsp;day.</h2>
+      <p class="lead" data-i18n="plan.lead">24 levels. 7 days each, 7 sets a day. Start where you are, and the app builds the next step so you meet a goal every day.</p>
+      <dl class="stats">
+        <div><dt data-i18n="plan.levels">Levels</dt><dd>24</dd></div>
+        <div><dt data-i18n="plan.sets">Sets / day</dt><dd>7</dd></div>
+        <div><dt data-i18n="plan.top">Top level</dt><dd>160</dd></div>
+      </dl>
+    </header>
+    <div class="plan__ui reveal">
+      <div class="levels" id="levels" role="tablist" data-i18n-attr="aria-label:plan.aria"></div>
+      <div class="levelcard" id="levelcard" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 EXERCISES -->
+<section class="sec" id="exercises">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-i18n="ex.eyebrow">10 variations</p>
+      <h2 data-i18n="ex.h2">Same floor.<br>Ten different&nbsp;workouts.</h2>
+    </header>
+    <div class="ex reveal">
+      <ul class="ex__list" id="exlist" role="tablist" data-i18n-attr="aria-label:ex.aria"></ul>
+      <div class="ex__view">
+        <div class="ex__video">
+          <video id="exvideo" muted loop playsinline preload="none" poster="assets/poster/1.jpg"></video>
+        </div>
+        <div class="ex__info" id="exinfo" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PROGRESS -->
+<section class="sec sec--alt" id="progress">
+  <div class="wrap progress">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-i18n="pr.eyebrow">Progress &amp; rating</p>
+      <h2 data-i18n="pr.h2">Watch the line<br>go&nbsp;up.</h2>
+      <p class="lead" data-i18n="pr.lead">A chart of every day, a history of every set, and a leaderboard to chase.</p>
+    </header>
+    <div class="progress__grid">
+      <div class="panel reveal">
+        <div class="panel__top"><span data-i18n="pr.sched">Schedule of push-ups by days</span><em><span data-i18n="pr.last">Last day:</span> <b class="up">+18.4%</b></em></div>
+        <svg class="chart" id="chart" viewBox="0 0 560 240" role="img" data-i18n-attr="aria-label:pr.chartAlt"></svg>
+        <div class="hist">
+          <div class="hist__row"><div><b>24</b> <span data-i18n="unit.pu">push-ups</span><small data-i18n="pr.d1">12 December 2025 · 18:42</small></div><span data-i18n="pr.cal13">13 Cal.</span><span data-i18n="pr.sp">0.5 p.u./s</span><span>00:00:48</span></div>
+          <div class="hist__row"><div><b>38</b> <span data-i18n="unit.pu">push-ups</span><small data-i18n="pr.d2">11 December 2025 · 07:15</small></div><span data-i18n="pr.cal21">21 Cal.</span><span data-i18n="pr.sp">0.5 p.u./s</span><span>00:01:16</span></div>
+        </div>
+      </div>
+      <div class="panel reveal">
+        <div class="panel__top"><span data-i18n="pr.rating">User rating</span><em data-i18n="pr.sample">Sample data</em></div>
+        <ol class="board" id="board"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PRIVACY -->
+<section class="sec privacy">
+  <div class="wrap">
+    <p class="eyebrow reveal" data-i18n="priv.eyebrow">Privacy</p>
+    <p class="privacy__big reveal" data-i18n="priv.big">Video is processed on your&nbsp;iPhone. It is never recorded, saved or sent anywhere.</p>
+  </div>
+</section>
+
+<!-- 07 PRO -->
+<section class="sec sec--alt" id="pro">
+  <div class="wrap pro">
+    <header class="sec__head reveal">
+      <p class="eyebrow" data-i18n="pro.eyebrow">Full version</p>
+      <h2 data-i18n="pro.h2">Get the full&nbsp;version.</h2>
+    </header>
+    <ul class="benefits">
+      <li class="reveal"><span>💪</span><p data-i18n="pro.b1">A personalised push-up plan for every day</p></li>
+      <li class="reveal"><span>🚀</span><p data-i18n="pro.b2">More than 20 levels of difficulty to improve your fitness significantly</p></li>
+      <li class="reveal"><span>🎯</span><p data-i18n="pro.b3">Daily goals created for you by the app</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 08 FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <header class="sec__head reveal"><p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p><h2 data-i18n="faq.h2">Good to know.</h2></header>
+    <div class="faq__list reveal">
+      <details><summary data-i18n="faq.q1">Is my camera video recorded?</summary><p data-i18n="faq.a1">No. On iPhone the front camera sees your face come closer and move away, and that is processed on the device. Nothing is recorded, saved or sent anywhere.</p></details>
+      <details><summary data-i18n="faq.q2">What if I don’t allow the camera?</summary><p data-i18n="faq.a2">iPhone then counts with the accelerometer: put the phone in your pocket and wait for the beeps. You can allow the camera later in Settings › Privacy &amp; Security › Camera.</p></details>
+      <details><summary data-i18n="faq.q3">How does Android count?</summary><p data-i18n="faq.a3">With the phone’s sensor. If counting is off, the sensor settings let you calibrate it to yourself.</p></details>
+      <details><summary data-i18n="faq.q4">Can I enter push-ups by hand?</summary><p data-i18n="faq.a4">Yes. If you don’t use automatic counting, enter the number manually.</p></details>
+      <details><summary data-i18n="faq.q5">Will it say the numbers out loud?</summary><p data-i18n="faq.a5">Every counted rep is spoken in your device language, so you never need to look at the screen.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CTA -->
+<section class="cta" id="download">
+  <div class="wrap cta__in reveal">
+    <img src="assets/app-icon.png" alt="" width="96" height="96" class="cta__icon">
+    <h2 data-i18n="cta.h2">Your first rep is<br>one tap away.</h2>
+    <div class="stores stores--center">
+      <a class="store" data-store="ios" href="#" data-i18n-attr="aria-label:store.ariaIos">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+        <span><small data-i18n="store.dl">Download on the</small>App Store</span>
+      </a>
+      <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.arms.workout.at.home" data-i18n-attr="aria-label:store.ariaAndroid">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8L13 12 3.6 22.2z"/><path fill="#00E176" d="M3.6 1.8L16.3 8.7 13 12z"/><path fill="#FF3A44" d="M3.6 22.2L16.3 15.3 13 12z"/><path fill="#FFC800" d="M16.3 8.7L20.6 11q.6 1 0 2l-4.3 2.300L13 12z"/></svg>
+        <span><small data-i18n="store.get">Get it on</small>Google Play</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="brand"><img src="assets/app-icon.png" alt="" width="24" height="24"> Push-ups Tracker</span>
+    <nav class="foot__links">
+      <a class="foot__link" href="support.html" data-i18n="foot.support">Support</a>
+      <a class="foot__link" href="https://kranus.com/workout/policy" target="_blank" rel="noopener" data-i18n="foot.privacy">Privacy Policy</a>
+      <a class="foot__link" href="https://kranus.com/workout/tos" target="_blank" rel="noopener" data-i18n="foot.terms">Terms of Use</a>
+    </nav>
+    <small data-i18n="foot.t">© 2026 Push-ups Tracker. Leaderboard names and figures are sample data.</small>
+  </div>
+</footer>
+
+<script src="assets/icons.js"></script>
+<script src="lang/en.js"></script>
+<script src="lang/uk.js"></script>
+<script src="lang/ru.js"></script>
+<script src="lang/es.js"></script>
+<script src="lang/fr.js"></script>
+<script src="lang/de.js"></script>
+<script src="lang/ja.js"></script>
+<script src="lang/zh.js"></script>
+<script src="lang/ko.js"></script>
+<script src="lang/vi.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
